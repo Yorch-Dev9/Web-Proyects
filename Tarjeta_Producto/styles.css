@@ -1,13 +1,19 @@
+*
+{
+    box-sizing: border-box;
+}
+
+
 body
 {
     background-color: #35eeee;
     display: flex;
     margin: 0;
     font-family: sans-serif;
-    box-sizing: border-box;
     min-height: 100vh;
     justify-content: center;
     align-items: center;
+    
     
 }
 
@@ -15,9 +21,9 @@ body
 .tarjeta
 {
     box-sizing: border-box;
+    max-width: 500px;
     padding: 10px;
     width: 80%;
-    height: 80%;
     border-radius: 20px;
     background-color: #fff;
     box-shadow: 0 0 15px 0;
@@ -25,18 +31,21 @@ body
 
 img
 {
-    width: 200px;
-    height: 150px;
+    max-width: 200px;
+    max-height: 150px;
+    width: 80%;
     display: block;
     margin: 20px auto;
     border: 1px solid #000 ;
     border-radius: 5px;
     box-shadow: 0 0 10px 0;
+    object-fit: cover;
 }
 
 h1
 {
     text-align: center;
+    overflow-wrap: anywhere;
 }
 
 h2
@@ -44,7 +53,7 @@ h2
     width: fit-content;
     margin: 15px auto;
     padding: 5px 15px;
-    border: 2px solid #000;
+
     background-color: #e8fc08;
     border: none;
     box-shadow: 0 0 9px 0;
@@ -55,13 +64,15 @@ h2
 
 p   
 {
-    max-width: 80%;
+   
     display: block;
     margin: auto;
     background-color: #feffff;
     border: 2px solid #000;
-    padding: 15px;
+    padding: 18px;
     text-align: justify;
+    
+    
 }
 
 button
@@ -77,5 +88,40 @@ button:hover
 {
     background-color: #4aa90b;
 }
+
+@media screen and (max-width: 410px) {
+    
+    p
+    {
+        font-size: .7rem;
+    }
+}
+
+@media screen and (max-height: 500px) {
+
+
+    body
+    {
+        align-items: flex-start;
+    }
+
+    
+
+    button
+    {
+        margin: 20px auto;
+    }
+
+    img
+    {
+        max-width: 200px;
+        width: 80%;
+        height: auto;
+    }
+    
+}
+
+    
+
 
 
