@@ -4,22 +4,91 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cafeteria</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>Cafe Aroma</header>
-    <nav>
-        <ul>
-            <li><a href="Inicio.html">Inicio</a></li>
-            <li><a href="Menu.html">Menu</a></li>
-            <li><a href="Nosotros.html">Sobre Nosotros</a></li>
-        </ul>
-    </nav>
-    <main>
-        <section>
-            <h2>El mejor cafe para tu dia</h2>
-        </section>
-    </main>
+
+    <!--Encabezado-->
     
-    <footer></footer>
+    <header>
+        <h1>Cafeteria Yorch & Asociados </h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#nosotros">Sobre nosotros</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--Principal-->
+    
+    <main>
+
+        <!--Inicio-->
+
+        <section id="inicio">
+            <h2>El mejor café de Tijuana </h2>
+            <p>Granos seleccionados y tostados artesanalmente para acompañarte en tus estudios o trabajo</p>
+        </section>
+
+        <!--Menú-->
+
+        <section id="menu">
+            
+            <h2>Conoce nuestro menu</h2>
+
+            <!--Apartado de productos-->
+
+            <div class="contenedor-productos">
+                <article class="tarjeta-producto">
+
+                    <h3>Latte</h3>
+                    <img src="img/latte.jpg" alt="Taza de cafe latte sobre un plato ">
+                    <p>Sutil armonía entre una extracción perfecta de espresso y leche vaporizada de textura sedosa, culminada con un delicado velo de microespuma.</p>
+                    <span>$55</span>
+
+
+                </article>
+                
+                <article class="tarjeta-producto">
+
+                    <h3>Cappuccino</h3>
+                    <img src="img/cappuccino.png" alt="Vaso transparente con café cappuccino ">
+                    <p>Carácter vibrante en una taza clásica: espresso de cuerpo intenso equilibrado con leche emulsionada y coronado con una generosa y aterciopelada corona de espuma.</p>
+                    <span>$65</span>
+
+
+                </article>
+
+                <article class="tarjeta-producto">
+
+                    <h3>Mocca</h3>
+                    <img src="img/mocca.png" alt="Café mocca dentro de un vaso transparente con asa">
+                    <p>Una exquisita fusión donde las notas profundas del espresso se entrelazan con fino cacao, leche cremosa y un sutil acabado de espuma.</p>
+                    <span>$70</span>
+
+
+                </article>
+            </div>
+            
+        </section>
+
+        <!--Historia-->
+
+        <section id="nosotros">
+            <h2>Conoce nuestra historia</h2>
+            <p>La cafeteria Yorch & Asociados es un pequeño negocio fundado por 5 jovenes emprendedores que buscaban servir cafe de calidad a precios accesibles </p>
+        </section>
+        
+    </main>
+
+    <!--Pie de página-->
+    
+    <footer>
+        <p>Todos los derechos reservados</p>
+    </footer>
+    
+    
 </body>
 </html>
