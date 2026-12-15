@@ -7,28 +7,171 @@
 
 body
 {
-    background-color: #FAF6F0;
+    background-color: #faf6f0;
     color: #2c1E16;
     font-family: Georgia;
+}
+
+/* Encabezado */
+
+.logo
+{
+    
+    max-width: 200px;
+    min-width: 100px;
+    
 }
 
 header
 {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 1rem;
+    border: 2px solid #000;
+    width: 100%;
+    
 }
+
+h1
+{
+    font-size: 2.4rem;
+    padding: 1rem;
+    margin-right: 3rem;
+    width: 90%;
+}
+
 
 nav ul
 {
+    font-size: 1.5rem;
+    white-space: nowrap;
+    margin-right: 11rem;
     display: flex;
+    align-items: center;
     list-style: none;
-    gap: 1.5rem;
+    gap: 4rem;
 }
 
 nav a
 {
-    color: #242a24;
     text-decoration: none;
+    color: #2c1E16 ;
+    
 }
+
+/* Sección Presentación */
+
+#inicio h2
+{
+    font-size: 1.5rem;
+    padding: 1rem;
+    margin: 1rem;
+    text-align: center;
+    background-color: #deab7e;
+}
+
+#inicio p
+{
+    margin: 1.3rem 0 0 .9rem;
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+/* Sección Menu */
+
+#menu h2
+{
+    margin: 2rem 1rem;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.contenedor-productos
+{
+    display: flex;
+    justify-content: space-between;
+    margin: 1rem ;
+    padding: 1.5rem;
+    border: 2px solid #000;
+    width: 95%;
+    
+}
+
+.contenedor-productos img
+{
+    width: 70%;
+    min-width: 200px;
+    height: 170px;
+    margin: 1rem auto;
+    display: block;
+}
+
+h3
+{
+    text-align: center;
+}
+
+.contenedor-productos p
+{
+    text-align: center;
+    max-width: 300px;
+    
+}
+
+span
+{
+    margin: 1.3rem auto;
+    display: block;
+    background-color: #d7b594;
+    padding: .4rem;
+    width: fit-content;
+    font-weight: bold;
+}
+
+/* Sección sobre nosotros */
+
+#nosotros h2
+{
+    text-align: center;
+    margin: 1rem;
+    font-size: 2rem;
+}
+
+#nosotros p
+{
+    margin: 1rem;
+    font-size: 1.3rem;
+    text-align: justify;
+}
+
+footer
+{
+    background-color: #48362b;
+    color: #fff;
+    font-weight: bold;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+@media (max-width: 850px) {
+
+    header
+    {
+        flex-direction: column;
+    }
+
+    h1
+    {
+        text-align: center;
+    }
+
+    
+}
+
+
+
+
+
+
+
+
