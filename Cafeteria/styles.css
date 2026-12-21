@@ -17,8 +17,9 @@ body
 .logo
 {
     
-    max-width: 200px;
-    min-width: 100px;
+    max-width: 150px;
+    min-width: 150px;
+    margin: 1rem;
     
 }
 
@@ -65,6 +66,11 @@ nav a
     
 }
 
+nav a:hover
+{
+    background-color: #dfb183;
+}
+
 /* Sección Presentación */
 
 #inicio h2
@@ -94,7 +100,7 @@ nav a
 
 .contenedor-productos
 {
-    width: 95%;
+    width: 95%;   
     display: flex;
     justify-content: space-between;
     padding: 1.5rem;
@@ -127,11 +133,9 @@ h3
     
 }
 
-
-
 span
 {
-    margin: 1.3rem auto;
+    margin: .5rem auto;
     display: block;
     background-color: #d7b594;
     padding: .4rem;
@@ -146,11 +150,12 @@ span
     text-align: center;
     margin: 1rem;
     font-size: 2rem;
+    
 }
 
 #nosotros p
 {
-    margin: 1rem;
+    margin: 1.5rem;
     font-size: 1.3rem;
     text-align: center;
 }
@@ -167,43 +172,70 @@ footer
 
 /* Media Queries */
 
-@media screen and (max-width: 376px) {
+/* Tablet */
+
+@media screen and (max-width: 769px) {
+
+    h1
+    {
+        font-size: 1.3rem;
+    }
+
+    nav a
+    {
+        font-size: 1.rem;
+    }
+    
+}
+
+
+
+
+
+/* Mobile M And S */
+
+@media screen and (max-width: 426px) {
+
+
+    /* Header */
 
     header
     {
         flex-direction: column;
-
-    
     }
 
     .logo
     {
+        margin: 1rem 0 0 0;
         max-width: 35vw;
-        
-    
+        height: 25vh; 
+        object-fit: contain;
     }
 
     h1
     {
+    
         font-size: 1.5rem;
         text-align: center;
         
     }
 
+    
+
     nav
     {
+        margin: 1rem 0 1rem;
         width: 100%;
     }
+
     nav ul
     {
 
-        margin: .5rem 0 1rem 0;
+        margin: .5rem 0 0 0;
         padding: 0;
         justify-content: space-evenly;
 
     }
-
-  
 
     nav a
     {
@@ -211,16 +243,28 @@ footer
         
     }
 
+    /* Inicio */
+
     #inicio h2
 
     {
-        font-size: 1.1rem;
+        
+        font-size: 1.2rem;
     }
 
     #inicio p
     {
         font-size: 1rem;
+        margin: 1.5rem 0 1.5rem 0;
         
+    }
+
+    /* Menú */
+
+    #menu h2
+    {
+        font-size: 2rem;
+        margin: 1.5rem 2rem 2rem 2rem ;
     }
 
     .contenedor-productos
@@ -240,8 +284,11 @@ footer
 
     .contenedor-productos span
     {
-        margin-bottom: 2rem;
+        margin-bottom: 1rem;
+        
     }
+
+    /* Sobre nosotros */
 
     #nosotros h2
     {
@@ -250,7 +297,7 @@ footer
 
     #nosotros p
     {
-        font-size: .8rem;
+        font-size: 1rem;
     }
 
 
