@@ -19,7 +19,7 @@ body
     
     max-width: 150px;
     min-width: 150px;
-    margin: 1rem;
+    margin: 1.5rem;
     
 }
 
@@ -33,7 +33,7 @@ header
 
 h1
 {
-    font-size: 2rem;
+    font-size: 2.5rem;
     margin: 1rem;
     
 }
@@ -49,11 +49,10 @@ nav ul
 {
     display: flex;
     justify-content: space-around;
-    align-items: center;
     list-style: none;
-    padding: 1rem;
     margin: 1rem;
-    text-align: center;
+    
+    
 }
 
 nav a
@@ -62,6 +61,8 @@ nav a
     text-decoration: none;
     color: #2c1E16 ;
     font-size: 2rem;
+    
+    
     
     
 }
@@ -172,18 +173,81 @@ footer
 
 /* Media Queries */
 
+/* Laptop 1024px */
+
+@media screen and (max-width: 1025px ) {
+
+    .logo
+    {
+        min-width: 50px;
+        max-width: 115px;
+    }
+
+    nav
+    {
+        width: 100%;
+    }
+
+    h1
+    {
+        font-size: 1.8rem;
+    }
+
+    nav a 
+    {
+        font-size: 1.5rem;
+    }
+   
+    .contenedor-productos p
+    {
+        font-size: 1.3rem;
+    }
+    
+    .contenedor-productos span
+    {
+        font-size: 1.2rem;
+        margin-top: 1.5rem;
+    }
+    
+}
+
 /* Tablet */
 
 @media screen and (max-width: 769px) {
 
+    header
+    {
+        flex-direction: column;
+    }
+
+    nav
+    {
+        width: 100%;
+    }
+
+    .logo
+    {
+        min-width: 50px;
+        max-width: 150px;
+        
+    }
+
     h1
     {
-        font-size: 1.3rem;
+        font-size: 2rem;
     }
+
+    nav ul
+    {
+        justify-content: space-evenly;
+        
+    }
+
+
 
     nav a
     {
-        font-size: 1.rem;
+        font-size: 1.5rem;
     }
     
 }
@@ -203,6 +267,8 @@ footer
     {
         flex-direction: column;
     }
+
+    
 
     .logo
     {
