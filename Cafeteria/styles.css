@@ -10,6 +10,10 @@ body
     background-color: #faf6f0;
     color: #2c1E16;
     font-family: Georgia;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    
 }
 
 /* Encabezado */
@@ -25,10 +29,13 @@ body
 
 header
 {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
     display: flex;
     align-items: center;
     border: 2px solid #000;
-
+    
 }
 
 h1
@@ -78,9 +85,12 @@ nav a:hover
 {
     font-size: 1.5rem;
     padding: 1rem;
-    margin: 1rem;
+    margin: 1rem auto;
+    width: 95%;
     text-align: center;
     background-color: #deab7e;
+    max-width: 1600px;
+    
 }
 
 #inicio p
@@ -102,6 +112,7 @@ nav a:hover
 .contenedor-productos
 {
     width: 95%;   
+    max-width: 1600px;
     display: flex;
     justify-content: space-between;
     padding: 1.5rem;
@@ -149,7 +160,7 @@ span
 #nosotros h2
 {
     text-align: center;
-    margin: 1rem;
+    margin: 2rem 0 0 0;
     font-size: 2rem;
     
 }
@@ -168,7 +179,9 @@ footer
     font-weight: bold;
     text-align: center;
     padding: 1rem;
-    margin-top: 2rem;
+    margin-top: auto;
+    width: 100%;
+
 }
 
 /* Media Queries */
@@ -261,14 +274,7 @@ footer
 @media screen and (max-width: 426px) {
 
 
-    /* Header */
 
-    header
-    {
-        flex-direction: column;
-    }
-
-    
 
     .logo
     {
@@ -299,8 +305,6 @@ footer
 
         margin: .5rem 0 0 0;
         padding: 0;
-        justify-content: space-evenly;
-
     }
 
     nav a
