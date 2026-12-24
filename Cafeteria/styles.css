@@ -42,6 +42,7 @@ h1
 {
     font-size: 2.5rem;
     margin: 1rem;
+    text-align: center;
     
 }
 
@@ -58,6 +59,8 @@ nav ul
     justify-content: space-around;
     list-style: none;
     margin: 1rem;
+    gap: 1.5rem;
+    
     
     
 }
@@ -68,6 +71,7 @@ nav a
     text-decoration: none;
     color: #2c1E16 ;
     font-size: 2rem;
+    white-space: nowrap ;
     
     
     
@@ -129,8 +133,9 @@ h3
 
 .contenedor-productos img
 {
-    width: 80%;
+    
     height: 170px;
+    width: 90%;
     margin: 1rem auto;
     display: block;
     object-fit: contain;
@@ -160,7 +165,7 @@ span
 #nosotros h2
 {
     text-align: center;
-    margin: 2rem 0 0 0;
+    margin: 1.5rem 0 0 0;
     font-size: 2rem;
     
 }
@@ -256,12 +261,46 @@ footer
         
     }
 
-
-
     nav a
     {
         font-size: 1.5rem;
     }
+
+     .contenedor-productos
+    {
+        flex-direction: column;
+    }
+
+    .contenedor-productos h3
+    {
+        font-size: 2rem;
+    }
+
+    .contenedor-productos img
+    {
+        width: 100%;
+        height: auto;
+        max-width: 350px;
+        
+    }
+
+    .contenedor-productos p
+    {
+        font-size: 1.5rem;
+        max-width: 90% ;
+        margin: 1.5rem auto;
+
+    }
+
+    .contenedor-productos span
+    {
+        margin-bottom: 2rem;
+        
+    }
+
+   
+
+    
     
 }
 
@@ -278,10 +317,8 @@ footer
 
     .logo
     {
-        margin: 1rem 0 0 0;
-        max-width: 35vw;
-        height: 25vh; 
-        object-fit: contain;
+        min-width: 50px;
+        max-width: 150px;
     }
 
     h1
@@ -347,9 +384,13 @@ footer
         font-size: 1.5rem;
     }
 
+    
+
     .contenedor-productos p
     {
         font-size: 1rem;
+        max-width: 100%;
+    
     }
 
     .contenedor-productos span
