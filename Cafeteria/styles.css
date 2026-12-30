@@ -3,6 +3,7 @@
     margin: 0;
     box-sizing: border-box;
     padding: 0;
+    
 }
 
 body
@@ -51,14 +52,13 @@ nav
 }
 
 
-
 nav ul
 {
     display: flex;
     justify-content: space-around;
     list-style: none;
     margin: 1rem;
-    gap: 2rem;
+    
     
     
     
@@ -68,21 +68,20 @@ nav a
 {
     
     text-decoration: none;
+    padding: 1rem;
     color: #2c1E16 ;
     font-size: 2rem;
     white-space: nowrap ;
-    
-    
-    
+    transition: background-color .3s ease;
     
 }
 
 nav a:hover
 {
     background-color: #dfb183;
-    padding: 1rem;
     border-radius: 10px;
-    transition: background-color .3s ease;
+    
+    
 }
 
 /* Sección Presentación */
@@ -117,10 +116,12 @@ nav a:hover
 
 .contenedor-productos
 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
     width: 95%;   
     max-width: 1600px;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
     gap: 2rem;
     padding: 1.5rem;
     margin: 1rem auto;
@@ -128,6 +129,12 @@ nav a:hover
     box-shadow: 0 0 10px 0;
     
     
+}
+
+.tarjeta-producto
+{
+    flex: 1 1 250px;
+    max-width: 350px;
 }
 
 h3
@@ -220,7 +227,7 @@ footer
 
     nav ul
     {
-    
+        margin: 1rem;
     
     }
 
@@ -249,7 +256,7 @@ footer
     header
     {
         flex-direction: column;
-        text-align: center;
+        
         
     }
 
@@ -274,23 +281,13 @@ footer
         margin: 1rem 0 2rem;
     }
 
-    nav ul
-    {
-        
-        justify-content: space-around;
-        
-    }
-
     nav a
     {
         font-size: 1.5rem;
        
     }
 
-    .contenedor-productos
-    {
-        flex-direction: column;
-    }
+    
 
     .contenedor-productos h3
     {
@@ -300,8 +297,9 @@ footer
     .contenedor-productos img
     {
         width: 100%;
-        height: auto;
+        height: 250px;
         max-width: 350px;
+        
         
     }
 
@@ -338,7 +336,6 @@ footer
     h1
     {
         font-size: 1.5rem;
-        text-align: center;
         margin: 1rem;
         
     }
@@ -347,7 +344,7 @@ footer
 
     nav
     {
-        margin: 0 ;
+        margin: 0;
         width: 100%;
         
     }
@@ -356,7 +353,8 @@ footer
     {
         
         align-items: center;
-        flex-wrap: wrap;
+
+        
         
     }
 
@@ -364,7 +362,6 @@ footer
     {
         font-size: 1rem;
         
-
     }
 
     /* Inicio */
@@ -391,10 +388,7 @@ footer
         margin: 1.5rem 2rem 2rem 2rem ;
     }
 
-    .contenedor-productos
-    {
-        flex-direction: column;
-    }
+    
 
     .contenedor-productos h3
     {
@@ -410,7 +404,7 @@ footer
     
     }
 
-    .contenedor-productos span
+    .precio
     {
         margin-bottom: 1rem;
         
@@ -427,9 +421,5 @@ footer
     {
         font-size: 1rem;
     }
-
-
-    
-    
 }
 
